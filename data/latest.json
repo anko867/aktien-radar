@@ -1,7 +1,7 @@
 {
  "run_utc_date": "2026-12-01",
- "run_utc": "2026-12-01T05:06:01Z",
- "stale_count": 84,
+ "run_utc": "2026-12-01T10:05:37Z",
+ "stale_count": 0,
  "asof": "2026-11-30",
  "top": [
   "STX",
@@ -30,6 +30,7 @@
   "AMAT",
   "ON",
   "ORCL",
+  "IFX.DE",
   "BE",
   "MU",
   "NRG",
@@ -40,26 +41,23 @@
   "FSLR",
   "INTC",
   "NOW",
-  "IFX.DE",
   "FIX",
   "TWLO",
   "CAT",
-  "GEV",
-  "COIN"
+  "RHM.DE",
+  "GEV"
  ],
  "counts": {
   "universe": 603,
-  "data": 602,
-  "liquid": 569,
-  "dd": 153,
+  "data": 603,
+  "liquid": 571,
+  "dd": 155,
   "pass": 42
  },
  "notes": [
   "S&P 500: 503 Aktien von Wikipedia gelesen",
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
-  "MDAX: 44 Aktien von Wikipedia gelesen",
-  "84 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis.",
-  "Ohne Kursdaten bei Yahoo (1): AES"
+  "MDAX: 44 Aktien von Wikipedia gelesen"
  ]
 }

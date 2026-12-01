@@ -27,6 +27,7 @@
   "AMAT",
   "ON",
   "ORCL",
+  "IFX.DE",
   "BE",
   "MU",
   "NRG",
@@ -37,12 +38,11 @@
   "FSLR",
   "INTC",
   "NOW",
-  "IFX.DE",
   "FIX",
   "TWLO",
   "CAT",
-  "GEV",
-  "COIN"
+  "RHM.DE",
+  "GEV"
  ],
  "score": {
   "STX": 95.8,
@@ -69,6 +69,7 @@
   "AMAT": 81.5,
   "ON": 80.8,
   "ORCL": 80.4,
+  "IFX.DE": 80.4,
   "BE": 80.1,
   "MU": 79.5,
   "NRG": 78.7,
@@ -79,11 +80,10 @@
   "FSLR": 75.4,
   "INTC": 75.0,
   "NOW": 74.5,
-  "IFX.DE": 74.3,
   "FIX": 74.0,
   "TWLO": 72.7,
   "CAT": 71.9,
-  "GEV": 71.0,
-  "COIN": 70.8
+  "RHM.DE": 71.6,
+  "GEV": 71.0
  }
 }
