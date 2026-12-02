@@ -1,7 +1,7 @@
 {
  "run_utc_date": "2026-12-02",
- "run_utc": "2026-12-02T05:05:50Z",
- "stale_count": 84,
+ "run_utc": "2026-12-02T10:05:43Z",
+ "stale_count": 1,
  "asof": "2026-12-01",
  "top": [
   "LRCX",
@@ -21,6 +21,7 @@
   "CIEN"
  ],
  "watch": [
+  "IFX.DE",
   "KLAC",
   "ALNY",
   "RKLB",
@@ -32,26 +33,25 @@
   "FSLR",
   "SMCI",
   "NRG",
-  "IFX.DE",
   "JBL",
   "ALB",
   "INTC",
   "VST",
-  "AIXA.DE",
   "DELL",
   "GEV",
   "ON",
   "ARM",
-  "HPE",
+  "AIXA.DE",
   "FIX",
   "NOW",
-  "ORCL"
+  "ORCL",
+  "HPE"
  ],
  "counts": {
   "universe": 603,
   "data": 603,
-  "liquid": 570,
-  "dd": 151,
+  "liquid": 569,
+  "dd": 149,
   "pass": 55
  },
  "notes": [
@@ -59,6 +59,6 @@
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
   "MDAX: 44 Aktien von Wikipedia gelesen",
-  "84 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
+  "1 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
  ]
 }
