@@ -1,7 +1,7 @@
 {
  "run_utc_date": "2026-12-03",
- "run_utc": "2026-12-03T05:05:03Z",
- "stale_count": 86,
+ "run_utc": "2026-12-03T10:04:58Z",
+ "stale_count": 2,
  "asof": "2026-12-02",
  "top": [
   "MRVL",
@@ -21,22 +21,23 @@
   "GLW"
  ],
  "watch": [
+  "IFX.DE",
   "LRCX",
   "DDOG",
   "AMAT",
   "KLAC",
   "ORCL",
-  "IFX.DE",
   "NRG",
   "ALB",
   "NBIS",
   "RDDT",
   "ALAB",
   "COIN",
+  "RHM.DE",
   "COHR",
   "FSLR",
-  "AIXA.DE",
   "DELL",
+  "AIXA.DE",
   "NOW",
   "SMCI",
   "JBL",
@@ -44,21 +45,20 @@
   "INTC",
   "ON",
   "GEV",
-  "FIX",
-  "AVGO"
+  "FIX"
  ],
  "counts": {
   "universe": 603,
   "data": 603,
   "liquid": 568,
-  "dd": 148,
-  "pass": 44
+  "dd": 147,
+  "pass": 45
  },
  "notes": [
   "S&P 500: 503 Aktien von Wikipedia gelesen",
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
   "MDAX: 44 Aktien von Wikipedia gelesen",
-  "86 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
+  "2 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
  ]
 }

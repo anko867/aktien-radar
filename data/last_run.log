@@ -1,19 +1,20 @@
 [    0s] Python 3.12.16, pandas 3.1.2, numpy 2.5.5, yfinance 1.8.0
 [    0s] Aktienliste: 603 Aktien
-[   45s] Kurse: 603 Aktien, Datenstand 2026-12-02
-[   45s] Handelbar: 568, Kandidaten fuer Analystendaten: 255
-[   53s] Top: 15 (alle Filter), Beobachtung: 25
+[   43s] Kurse: 603 Aktien, Datenstand 2026-12-02
+[   44s] Handelbar: 568, Kandidaten fuer Analystendaten: 255
+[   51s] Top: 15 (alle Filter), Beobachtung: 25
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: IFX.DE"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: RHM.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: AIXA.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: BVB.DE"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SHA0.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: EIN.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ANT"}}}
-[   54s] Analystenverlauf geladen
-[   57s] Nachrichten geladen (34 mit Treffern)
-[  138s] SEC-Insiderdaten: 40 von 40
-[  139s] FRED: OK: 3 von 3 Reihen
-[  234s] Finnhub: OK: 40 von 40 Aktien
-[  234s] Alpha Vantage: OK: 15 von 15 Aktien (0 neu abgerufen, Rest aus dem Zwischenspeicher dieses Tages)
-[  238s] Financial Modeling Prep: OK: 40 Gegenproben
-[  238s] Seite geschrieben: docs/index.html (822 KB)
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SHA0.DE"}}}
+[   52s] Analystenverlauf geladen
+[   55s] Nachrichten geladen (25 mit Treffern)
+[  128s] SEC-Insiderdaten: 39 von 39
+[  129s] FRED: OK: 3 von 3 Reihen
+[  219s] Finnhub: OK: 39 von 39 Aktien
+[  219s] Alpha Vantage: OK: 15 von 15 Aktien (0 neu abgerufen, Rest aus dem Zwischenspeicher dieses Tages)
+[  221s] Financial Modeling Prep: OK: 39 Gegenproben
+[  221s] Seite geschrieben: docs/index.html (799 KB)
