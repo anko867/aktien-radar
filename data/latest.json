@@ -1,22 +1,22 @@
 {
  "run_utc_date": "2026-12-04",
- "run_utc": "2026-12-04T05:05:17Z",
- "stale_count": 85,
+ "run_utc": "2026-12-04T10:04:56Z",
+ "stale_count": 2,
  "asof": "2026-12-03",
  "top": [
   "LRCX",
-  "SNDK",
   "AMAT",
-  "STX",
   "MRVL",
   "WDC",
+  "STX",
   "FLEX",
-  "NBIS",
+  "IFX.DE",
   "LITE",
+  "NBIS",
   "CRWV",
+  "MU",
   "ALNY",
   "ALAB",
-  "MU",
   "TER",
   "GLW"
  ],
@@ -33,11 +33,9 @@
   "DDOG",
   "SMCI",
   "JBL",
-  "IFX.DE",
   "ALB",
   "NRG",
   "INTC",
-  "RHM.DE",
   "ON",
   "NOW",
   "ARM",
@@ -45,20 +43,22 @@
   "COHR",
   "Q",
   "APTV",
-  "FCX"
+  "COIN",
+  "FCX",
+  "HPE"
  ],
  "counts": {
   "universe": 603,
   "data": 603,
-  "liquid": 568,
+  "liquid": 567,
   "dd": 147,
-  "pass": 50
+  "pass": 51
  },
  "notes": [
   "S&P 500: 503 Aktien von Wikipedia gelesen",
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
   "MDAX: 44 Aktien von Wikipedia gelesen",
-  "85 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
+  "2 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
  ]
 }
