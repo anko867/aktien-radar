@@ -2626,5 +2626,23 @@
   "max_gain": null,
   "min_gain": null,
   "sp_gain": null
+ },
+ {
+  "ticker": "SNDK",
+  "name": "Sandisk",
+  "signal_date": "2026-12-03",
+  "score": 95.6,
+  "price_at_signal": 101.12,
+  "entry_date": null,
+  "entry_open": null,
+  "status": "wartet",
+  "days": 0,
+  "hit": false,
+  "hit_date": null,
+  "days_to_hit": null,
+  "last_gain": null,
+  "max_gain": null,
+  "min_gain": null,
+  "sp_gain": null
  }
 ]

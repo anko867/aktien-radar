@@ -2,6 +2,7 @@
  "asof": "2026-12-03",
  "top": [
   "LRCX",
+  "SNDK",
   "AMAT",
   "STX",
   "MRVL",
@@ -14,10 +15,10 @@
   "ALAB",
   "MU",
   "TER",
-  "GLW",
-  "CIEN"
+  "GLW"
  ],
  "watch": [
+  "CIEN",
   "VRT",
   "ORCL",
   "AXON",
@@ -41,11 +42,11 @@
   "COHR",
   "Q",
   "APTV",
-  "FCX",
-  "COIN"
+  "FCX"
  ],
  "score": {
   "LRCX": 96.2,
+  "SNDK": 95.6,
   "AMAT": 95.5,
   "STX": 95.3,
   "MRVL": 95.3,
@@ -83,7 +84,6 @@
   "COHR": 72.3,
   "Q": 72.3,
   "APTV": 71.7,
-  "FCX": 71.7,
-  "COIN": 71.3
+  "FCX": 71.7
  }
 }
