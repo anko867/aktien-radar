@@ -1,7 +1,7 @@
 {
  "run_utc_date": "2026-12-05",
- "run_utc": "2026-12-05T05:05:38Z",
- "stale_count": 85,
+ "run_utc": "2026-12-05T10:04:43Z",
+ "stale_count": 1,
  "asof": "2026-12-04",
  "top": [
   "SNDK",
@@ -12,54 +12,53 @@
   "LITE",
   "CIEN",
   "RKLB",
-  "IFX.DE",
   "MU",
   "GLW",
   "ALNY",
   "NRG",
   "COHR",
-  "KLAC"
+  "KLAC",
+  "RHM.DE"
  ],
  "watch": [
   "LRCX",
   "FLEX",
   "TER",
+  "IFX.DE",
   "AXON",
   "NBIS",
   "RDDT",
   "CRWV",
+  "KGX.DE",
   "HOOD",
   "DDOG",
   "JBL",
   "FIX",
   "INTC",
   "AMAT",
+  "AIXA.DE",
   "NOW",
   "ORCL",
   "ALB",
-  "AIXA.DE",
   "ALAB",
   "VST",
   "COIN",
   "GEV",
   "FCX",
-  "MCHP",
-  "AVGO",
-  "FSLR"
+  "MCHP"
  ],
  "counts": {
   "universe": 603,
-  "data": 602,
-  "liquid": 567,
-  "dd": 149,
-  "pass": 34
+  "data": 603,
+  "liquid": 568,
+  "dd": 150,
+  "pass": 36
  },
  "notes": [
   "S&P 500: 503 Aktien von Wikipedia gelesen",
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
   "MDAX: 44 Aktien von Wikipedia gelesen",
-  "85 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis.",
-  "Ohne Kursdaten bei Yahoo (1): APP"
+  "1 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
  ]
 }

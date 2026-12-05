@@ -1,22 +1,21 @@
 [    0s] Python 3.12.16, pandas 3.1.2, numpy 2.5.5, yfinance 1.8.0
 [    0s] Aktienliste: 603 Aktien
-
-1 Failed download:
-['APP']: OperationalError('database is locked')
-[   57s] Kurse: 602 Aktien, Datenstand 2026-12-04
-[   57s] Handelbar: 567, Kandidaten fuer Analystendaten: 260
-[   65s] Top: 15 (alle Filter), Beobachtung: 25
+[   47s] Kurse: 603 Aktien, Datenstand 2026-12-04
+[   48s] Handelbar: 568, Kandidaten fuer Analystendaten: 261
+[   55s] Top: 15 (alle Filter), Beobachtung: 25
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: RHM.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: IFX.DE"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: KGX.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: AIXA.DE"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: BVB.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: EIN.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SHA0.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ANT"}}}
-[   67s] Analystenverlauf geladen
-[   71s] Nachrichten geladen (38 mit Treffern)
-[  153s] SEC-Insiderdaten: 40 von 40
-[  155s] FRED: OK: 3 von 3 Reihen
-[  248s] Finnhub: OK: 40 von 40 Aktien
-[  267s] Alpha Vantage: OK: 14 von 14 Aktien (14 neu abgerufen, Rest aus dem Zwischenspeicher dieses Tages)
-[  269s] Financial Modeling Prep: OK: 40 Gegenproben
-[  269s] Seite geschrieben: docs/index.html (832 KB)
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: BVB.DE"}}}
+[   56s] Analystenverlauf geladen
+[   60s] Nachrichten geladen (30 mit Treffern)
+[  128s] SEC-Insiderdaten: 38 von 38
+[  128s] FRED: OK: 3 von 3 Reihen
+[  215s] Finnhub: OK: 38 von 38 Aktien
+[  215s] Alpha Vantage: OK: 14 von 14 Aktien (0 neu abgerufen, Rest aus dem Zwischenspeicher dieses Tages)
+[  217s] Financial Modeling Prep: OK: 38 Gegenproben
+[  217s] Seite geschrieben: docs/index.html (811 KB)
