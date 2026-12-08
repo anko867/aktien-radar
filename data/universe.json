@@ -50,13 +50,6 @@
   ],
   "region": "US"
  },
- "AES": {
-  "name": "AES Corporation",
-  "indices": [
-   "S&P 500"
-  ],
-  "region": "US"
- },
  "AFL": {
   "name": "Aflac",
   "indices": [
@@ -444,13 +437,6 @@
  },
  "BBY": {
   "name": "Best Buy",
-  "indices": [
-   "S&P 500"
-  ],
-  "region": "US"
- },
- "TECH": {
-  "name": "Bio-Techne",
   "indices": [
    "S&P 500"
   ],
@@ -2827,6 +2813,13 @@
   ],
   "region": "US"
  },
+ "RKT": {
+  "name": "Rocket Companies",
+  "indices": [
+   "S&P 500"
+  ],
+  "region": "US"
+ },
  "ROK": {
   "name": "Rockwell Automation",
   "indices": [
@@ -2924,6 +2917,13 @@
  },
  "NOW": {
   "name": "ServiceNow",
+  "indices": [
+   "S&P 500"
+  ],
+  "region": "US"
+ },
+ "SN": {
+  "name": "SharkNinja",
   "indices": [
    "S&P 500"
   ],
