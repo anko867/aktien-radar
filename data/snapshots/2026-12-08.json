@@ -5,21 +5,21 @@
   "MRVL",
   "WDC",
   "LITE",
-  "RHM.DE",
   "COHR",
   "DDOG",
   "NOW",
   "NRG",
+  "KGX.DE",
   "COIN",
+  "RHM.DE",
   "FCX",
   "VST",
   "AXON",
-  "DELL",
-  "HPE"
+  "DELL"
  ],
  "watch": [
-  "ORCL",
   "IFX.DE",
+  "ORCL",
   "HOOD",
   "LRCX",
   "VRT",
@@ -42,26 +42,26 @@
   "ALB",
   "RKLB",
   "NVDA",
-  "AMD"
+  "HPE"
  ],
  "score": {
   "ALNY": 84.4,
   "MRVL": 83.5,
   "WDC": 83.0,
   "LITE": 82.2,
-  "RHM.DE": 81.7,
   "COHR": 81.1,
   "DDOG": 81.1,
   "NOW": 79.7,
   "NRG": 78.0,
+  "KGX.DE": 77.9,
   "COIN": 77.8,
+  "RHM.DE": 76.3,
   "FCX": 73.1,
   "VST": 70.2,
   "AXON": 69.6,
   "DELL": 66.6,
-  "HPE": 66.5,
+  "IFX.DE": 85.6,
   "ORCL": 80.3,
-  "IFX.DE": 79.9,
   "HOOD": 76.6,
   "LRCX": 76.2,
   "VRT": 75.6,
@@ -84,6 +84,6 @@
   "ALB": 67.3,
   "RKLB": 67.2,
   "NVDA": 66.6,
-  "AMD": 66.4
+  "HPE": 66.5
  }
 }

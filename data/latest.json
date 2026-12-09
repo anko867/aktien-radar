@@ -1,28 +1,28 @@
 {
  "run_utc_date": "2026-12-09",
- "run_utc": "2026-12-09T05:05:38Z",
- "stale_count": 84,
+ "run_utc": "2026-12-09T10:05:15Z",
+ "stale_count": 0,
  "asof": "2026-12-08",
  "top": [
   "ALNY",
   "MRVL",
   "WDC",
   "LITE",
-  "RHM.DE",
   "COHR",
   "DDOG",
   "NOW",
   "NRG",
+  "KGX.DE",
   "COIN",
+  "RHM.DE",
   "FCX",
   "VST",
   "AXON",
-  "DELL",
-  "HPE"
+  "DELL"
  ],
  "watch": [
-  "ORCL",
   "IFX.DE",
+  "ORCL",
   "HOOD",
   "LRCX",
   "VRT",
@@ -45,20 +45,20 @@
   "ALB",
   "RKLB",
   "NVDA",
-  "AMD"
+  "HPE"
  ],
  "counts": {
   "universe": 603,
-  "data": 603,
-  "liquid": 570,
-  "dd": 159,
-  "pass": 25
+  "data": 602,
+  "liquid": 569,
+  "dd": 160,
+  "pass": 26
  },
  "notes": [
   "S&P 500: 503 Aktien von Wikipedia gelesen",
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
   "MDAX: 44 Aktien von Wikipedia gelesen",
-  "84 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
+  "Ohne Kursdaten bei Yahoo (1): APO"
  ]
 }
