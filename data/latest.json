@@ -1,7 +1,7 @@
 {
  "run_utc_date": "2026-12-11",
- "run_utc": "2026-12-11T05:05:54Z",
- "stale_count": 84,
+ "run_utc": "2026-12-11T10:05:16Z",
+ "stale_count": 0,
  "asof": "2026-12-10",
  "top": [
   "MRVL",
@@ -14,8 +14,8 @@
   "AXON",
   "KGX.DE",
   "DELL",
-  "VST",
   "ENR.DE",
+  "VST",
   "NFLX",
   "P",
   "BKNG"
@@ -26,12 +26,12 @@
   "VRT",
   "AMAT",
   "NOW",
-  "STX",
   "WDC",
+  "STX",
   "GLW",
   "ORCL",
-  "CIEN",
   "IFX.DE",
+  "CIEN",
   "TER",
   "NBIS",
   "ALAB",
@@ -42,24 +42,22 @@
   "TWLO",
   "AMD",
   "FSLR",
-  "FIX",
   "AIXA.DE",
+  "FIX",
   "NVDA",
   "RKLB"
  ],
  "counts": {
   "universe": 603,
-  "data": 602,
-  "liquid": 569,
-  "dd": 178,
-  "pass": 19
+  "data": 603,
+  "liquid": 570,
+  "dd": 177,
+  "pass": 18
  },
  "notes": [
   "S&P 500: 503 Aktien von Wikipedia gelesen",
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
-  "MDAX: 44 Aktien von Wikipedia gelesen",
-  "84 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis.",
-  "Ohne Kursdaten bei Yahoo (1): AEE"
+  "MDAX: 44 Aktien von Wikipedia gelesen"
  ]
 }
