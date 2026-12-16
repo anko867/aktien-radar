@@ -8,14 +8,14 @@
   "FLEX",
   "MU",
   "COHR",
-  "AIXA.DE",
   "RKLB",
   "NRG",
   "ALNY",
   "RHM.DE",
   "TWLO",
   "DDOG",
-  "AVGO"
+  "AVGO",
+  "VST"
  ],
  "watch": [
   "ALAB",
@@ -29,6 +29,7 @@
   "IFX.DE",
   "HOOD",
   "TER",
+  "AIXA.DE",
   "COIN",
   "KLAC",
   "DELL",
@@ -38,11 +39,10 @@
   "NVDA",
   "ALB",
   "AMD",
-  "ENR.DE",
   "FIX",
   "Q",
-  "VST",
-  "GEV"
+  "GEV",
+  "MCHP"
  ],
  "score": {
   "ORCL": 94.5,
@@ -52,14 +52,14 @@
   "FLEX": 87.6,
   "MU": 85.0,
   "COHR": 79.8,
-  "AIXA.DE": 79.8,
   "RKLB": 79.6,
   "NRG": 79.0,
   "ALNY": 78.6,
-  "RHM.DE": 74.0,
-  "TWLO": 71.5,
+  "RHM.DE": 71.7,
+  "TWLO": 70.9,
   "DDOG": 70.0,
   "AVGO": 66.7,
+  "VST": 65.5,
   "ALAB": 78.2,
   "ARM": 77.1,
   "LRCX": 76.2,
@@ -68,9 +68,10 @@
   "AMAT": 75.5,
   "STX": 75.0,
   "GLW": 74.5,
-  "IFX.DE": 74.1,
+  "IFX.DE": 74.3,
   "HOOD": 73.7,
   "TER": 73.0,
+  "AIXA.DE": 72.5,
   "COIN": 71.8,
   "KLAC": 71.7,
   "DELL": 71.6,
@@ -80,10 +81,9 @@
   "NVDA": 68.7,
   "ALB": 67.3,
   "AMD": 66.9,
-  "ENR.DE": 65.9,
   "FIX": 65.9,
   "Q": 65.8,
-  "VST": 65.5,
-  "GEV": 65.5
+  "GEV": 65.5,
+  "MCHP": 65.0
  }
 }
