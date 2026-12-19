@@ -2730,7 +2730,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.055520303762208845,
+  "last_gain": -0.059010170791207184,
   "max_gain": 0.017449214120334178,
   "min_gain": -0.07931471966029835,
   "sp_gain": 0.010908909972997094
@@ -2820,8 +2820,8 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.07371534542299885,
-  "max_gain": 0.07371534542299885,
+  "last_gain": 0.07568538511250966,
+  "max_gain": 0.07568538511250966,
   "min_gain": 0.009850574218094987,
   "sp_gain": 0.03615379684887965
  },
@@ -2910,8 +2910,8 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.07132820632285419,
-  "max_gain": 0.07132820632285419,
+  "last_gain": 0.12192555630109991,
+  "max_gain": 0.12192555630109991,
   "min_gain": 0.005270608949553557,
   "sp_gain": 0.04534989884245566
  },
@@ -2928,9 +2928,9 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.015875015258789094,
+  "last_gain": -0.02949996948242184,
   "max_gain": 0.042874984741210875,
-  "min_gain": -0.015875015258789094,
+  "min_gain": -0.02949996948242184,
   "sp_gain": 0.04534989884245566
  },
  {
@@ -3048,15 +3048,15 @@
   "score": 86.3,
   "price_at_signal": 47.96,
   "entry_date": "2026-12-18",
-  "entry_open": 47.96,
+  "entry_open": 47.5,
   "status": "läuft",
   "days": 1,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.0,
-  "max_gain": 0.0,
-  "min_gain": 0.0,
+  "last_gain": 0.05263157894736836,
+  "max_gain": 0.05263157894736836,
+  "min_gain": 0.05263157894736836,
   "sp_gain": 0.014552702532805384
  },
  {

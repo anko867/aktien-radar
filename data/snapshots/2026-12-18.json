@@ -9,17 +9,17 @@
   "FSLR",
   "NOW",
   "WDC",
-  "IFX.DE",
   "CRWV",
   "FLEX",
   "NBIS",
   "STX",
   "GLW",
-  "NVDA"
+  "NVDA",
+  "ALNY"
  ],
  "watch": [
-  "ALNY",
   "TER",
+  "IFX.DE",
   "HOOD",
   "RKLB",
   "MRVL",
@@ -27,7 +27,6 @@
   "ALB",
   "LITE",
   "COIN",
-  "AIXA.DE",
   "ALAB",
   "KLAC",
   "ARM",
@@ -36,13 +35,14 @@
   "INTC",
   "NRG",
   "SMCI",
+  "AIXA.DE",
   "INTU",
   "FIX",
   "Q",
   "DELL",
   "RDDT",
-  "RHM.DE",
-  "ON"
+  "ON",
+  "DDOG"
  ],
  "score": {
   "ORCL": 94.7,
@@ -53,7 +53,6 @@
   "FSLR": 89.2,
   "NOW": 87.7,
   "WDC": 86.9,
-  "IFX.DE": 86.3,
   "CRWV": 85.9,
   "FLEX": 85.7,
   "NBIS": 85.7,
@@ -62,6 +61,7 @@
   "NVDA": 84.7,
   "ALNY": 84.6,
   "TER": 84.1,
+  "IFX.DE": 83.6,
   "HOOD": 83.1,
   "RKLB": 82.4,
   "MRVL": 82.1,
@@ -69,7 +69,6 @@
   "ALB": 79.5,
   "LITE": 78.1,
   "COIN": 77.8,
-  "AIXA.DE": 76.6,
   "ALAB": 76.3,
   "KLAC": 76.1,
   "ARM": 75.2,
@@ -78,12 +77,13 @@
   "INTC": 73.8,
   "NRG": 73.7,
   "SMCI": 73.6,
+  "AIXA.DE": 73.4,
   "INTU": 71.8,
   "FIX": 71.0,
   "Q": 69.8,
   "DELL": 69.7,
   "RDDT": 69.7,
-  "RHM.DE": 69.3,
-  "ON": 68.7
+  "ON": 68.7,
+  "DDOG": 68.1
  }
 }

@@ -1,7 +1,7 @@
 {
  "run_utc_date": "2026-12-19",
- "run_utc": "2026-12-19T05:06:02Z",
- "stale_count": 84,
+ "run_utc": "2026-12-19T09:43:28Z",
+ "stale_count": 0,
  "asof": "2026-12-18",
  "top": [
   "ORCL",
@@ -12,17 +12,17 @@
   "FSLR",
   "NOW",
   "WDC",
-  "IFX.DE",
   "CRWV",
   "FLEX",
   "NBIS",
   "STX",
   "GLW",
-  "NVDA"
+  "NVDA",
+  "ALNY"
  ],
  "watch": [
-  "ALNY",
   "TER",
+  "IFX.DE",
   "HOOD",
   "RKLB",
   "MRVL",
@@ -30,7 +30,6 @@
   "ALB",
   "LITE",
   "COIN",
-  "AIXA.DE",
   "ALAB",
   "KLAC",
   "ARM",
@@ -39,26 +38,26 @@
   "INTC",
   "NRG",
   "SMCI",
+  "AIXA.DE",
   "INTU",
   "FIX",
   "Q",
   "DELL",
   "RDDT",
-  "RHM.DE",
-  "ON"
+  "ON",
+  "DDOG"
  ],
  "counts": {
   "universe": 603,
   "data": 603,
-  "liquid": 569,
+  "liquid": 571,
   "dd": 167,
-  "pass": 63
+  "pass": 62
  },
  "notes": [
   "S&P 500: 503 Aktien von Wikipedia gelesen",
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
-  "MDAX: 44 Aktien von Wikipedia gelesen",
-  "84 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
+  "MDAX: 44 Aktien von Wikipedia gelesen"
  ]
 }
