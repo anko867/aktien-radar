@@ -28,11 +28,12 @@
   "APTV",
   "LITE",
   "KLAC",
+  "KGX.DE",
   "TWLO",
   "ARM",
+  "AIXA.DE",
   "CIEN",
   "INTC",
-  "AIXA.DE",
   "SMCI",
   "FCX",
   "NRG",
@@ -40,9 +41,8 @@
   "Q",
   "ON",
   "DELL",
-  "COHR",
-  "DDOG",
-  "ENR.DE"
+  "RHM.DE",
+  "COHR"
  ],
  "score": {
   "LRCX": 90.2,
@@ -57,7 +57,7 @@
   "NBIS": 84.8,
   "NVDA": 84.6,
   "TER": 84.5,
-  "IFX.DE": 83.6,
+  "IFX.DE": 84.0,
   "ALB": 83.3,
   "MRVL": 82.3,
   "COIN": 83.8,
@@ -70,11 +70,12 @@
   "APTV": 79.6,
   "LITE": 78.4,
   "KLAC": 78.4,
+  "KGX.DE": 77.9,
   "TWLO": 76.0,
   "ARM": 74.7,
+  "AIXA.DE": 74.5,
   "CIEN": 73.5,
   "INTC": 73.4,
-  "AIXA.DE": 73.4,
   "SMCI": 73.2,
   "FCX": 72.1,
   "NRG": 72.0,
@@ -82,8 +83,7 @@
   "Q": 70.8,
   "ON": 69.6,
   "DELL": 69.0,
-  "COHR": 68.3,
-  "DDOG": 67.6,
-  "ENR.DE": 67.2
+  "RHM.DE": 68.9,
+  "COHR": 68.3
  }
 }
