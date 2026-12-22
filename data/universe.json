@@ -1031,8 +1031,7 @@
  "DXCM": {
   "name": "Dexcom",
   "indices": [
-   "S&P 500",
-   "Nasdaq-100"
+   "S&P 500"
   ],
   "region": "US"
  },
@@ -1535,7 +1534,8 @@
  "GM": {
   "name": "General Motors",
   "indices": [
-   "S&P 500"
+   "S&P 500",
+   "Nasdaq-100"
   ],
   "region": "US"
  },
@@ -1641,7 +1641,8 @@
  "HLT": {
   "name": "Hilton Worldwide",
   "indices": [
-   "S&P 500"
+   "S&P 500",
+   "Nasdaq-100"
   ],
   "region": "US"
  },
@@ -1935,7 +1936,8 @@
  "KMB": {
   "name": "Kimberly-Clark",
   "indices": [
-   "S&P 500"
+   "S&P 500",
+   "Nasdaq-100"
   ],
   "region": "US"
  },
@@ -2222,8 +2224,7 @@
  "MCHP": {
   "name": "Microchip Technology",
   "indices": [
-   "S&P 500",
-   "Nasdaq-100"
+   "S&P 500"
   ],
   "region": "US"
  },
@@ -2478,8 +2479,7 @@
  "ODFL": {
   "name": "Old Dominion",
   "indices": [
-   "S&P 500",
-   "Nasdaq-100"
+   "S&P 500"
   ],
   "region": "US"
  },
@@ -3606,8 +3606,8 @@
   ],
   "region": "US"
  },
- "ALNY": {
-  "name": "Alnylam Pharmaceuticals",
+ "ANT": {
+  "name": "Anthropic",
   "indices": [
    "Nasdaq-100"
   ],
@@ -3641,15 +3641,15 @@
   ],
   "region": "US"
  },
- "CRWV": {
-  "name": "CoreWeave",
+ "FER": {
+  "name": "Ferrovial",
   "indices": [
    "Nasdaq-100"
   ],
   "region": "US"
  },
- "FER": {
-  "name": "Ferrovial",
+ "MDLN": {
+  "name": "Medline Inc.",
   "indices": [
    "Nasdaq-100"
   ],
