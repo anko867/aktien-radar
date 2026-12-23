@@ -1,6 +1,6 @@
 {
- "run_utc_date": "2026-12-22",
- "run_utc": "2026-12-22T10:05:42Z",
+ "run_utc_date": "2026-12-23",
+ "run_utc": "2026-12-23T05:05:09Z",
  "stale_count": 0,
  "asof": "2026-12-21",
  "top": [
@@ -17,8 +17,8 @@
   "NVDA",
   "TER",
   "IFX.DE",
-  "ALB",
-  "MRVL"
+  "MRVL",
+  "ALB"
  ],
  "watch": [
   "COIN",
@@ -35,9 +35,9 @@
   "TWLO",
   "ARM",
   "AIXA.DE",
+  "SMCI",
   "CIEN",
   "INTC",
-  "SMCI",
   "FCX",
   "NRG",
   "FIX",
@@ -51,13 +51,14 @@
   "universe": 602,
   "data": 602,
   "liquid": 570,
-  "dd": 162,
+  "dd": 160,
   "pass": 61
  },
  "notes": [
   "S&P 500: 503 Aktien von Wikipedia gelesen",
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
-  "MDAX: 44 Aktien von Wikipedia gelesen"
+  "MDAX: 44 Aktien von Wikipedia gelesen",
+  "Für den 22.12.2026 hatte Yahoo nur bei 0 % der Aktien Kurse (Feiertag oder Tagesdaten noch nicht abgeschlossen). Datenstand ist deshalb der 21.12.2026."
  ]
 }

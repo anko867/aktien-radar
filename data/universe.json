@@ -93,13 +93,6 @@
   ],
   "region": "US"
  },
- "ARE": {
-  "name": "Alexandria Real Estate Equities",
-  "indices": [
-   "S&P 500"
-  ],
-  "region": "US"
- },
  "ALGN": {
   "name": "Align Technology",
   "indices": [
@@ -692,6 +685,13 @@
  },
  "CHTR": {
   "name": "Charter Communications",
+  "indices": [
+   "S&P 500"
+  ],
+  "region": "US"
+ },
+ "LNG": {
+  "name": "Cheniere Energy",
   "indices": [
    "S&P 500"
   ],
@@ -2297,13 +2297,6 @@
   ],
   "region": "US"
  },
- "MOS": {
-  "name": "Mosaic Company (The)",
-  "indices": [
-   "S&P 500"
-  ],
-  "region": "US"
- },
  "MSI": {
   "name": "Motorola Solutions",
   "indices": [
@@ -2822,6 +2815,13 @@
  },
  "ROK": {
   "name": "Rockwell Automation",
+  "indices": [
+   "S&P 500"
+  ],
+  "region": "US"
+ },
+ "ROIV": {
+  "name": "Roivant Sciences",
   "indices": [
    "S&P 500"
   ],
