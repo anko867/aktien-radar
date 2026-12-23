@@ -1,25 +1,21 @@
 [    0s] Python 3.12.16, pandas 3.1.2, numpy 2.5.5, yfinance 1.9.0
 [    0s] Aktienliste: 602 Aktien
-
-1 Failed download:
-['AEP']: OperationalError('database is locked')
 Für den 22.12.2026 hatte Yahoo nur bei 14 % der Aktien Kurse (Feiertag oder Tagesdaten noch nicht abgeschlossen). Datenstand ist deshalb der 21.12.2026.
-[   54s] Kurse: 601 Aktien, Datenstand 2026-12-21
-[   54s] Handelbar: 569, Kandidaten fuer Analystendaten: 287
-[   64s] Top: 15 (alle Filter), Beobachtung: 25
+[   56s] Kurse: 602 Aktien, Datenstand 2026-12-21
+[   57s] Handelbar: 570, Kandidaten fuer Analystendaten: 287
+[   68s] Top: 15 (alle Filter), Beobachtung: 25
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: IFX.DE"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: KGX.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: AIXA.DE"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: KGX.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: RHM.DE"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SHA0.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: BVB.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: EIN.DE"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SHA0.DE"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ANT"}}}
-[   67s] Analystenverlauf geladen
-[   71s] Nachrichten geladen (39 mit Treffern)
-[  143s] SEC-Insiderdaten: 38 von 38
-[  143s] FRED: OK: 3 von 3 Reihen
-[  234s] Finnhub: OK: 38 von 38 Aktien
-[  234s] Alpha Vantage: OK: 14 von 14 Aktien (0 neu abgerufen, Rest aus dem Zwischenspeicher dieses Tages)
-[  241s] Financial Modeling Prep: OK: 38 Gegenproben
-[  241s] Seite geschrieben: docs/index.html (838 KB)
+[   71s] Analystenverlauf geladen
+[   74s] Nachrichten geladen (39 mit Treffern)
+[  161s] SEC-Insiderdaten: 38 von 38
+[  161s] FRED: OK: 3 von 3 Reihen
+[  271s] Finnhub: OK: 38 von 38 Aktien
+[  271s] Alpha Vantage: OK: 14 von 14 Aktien (0 neu abgerufen, Rest aus dem Zwischenspeicher dieses Tages)
+[  280s] Financial Modeling Prep: OK: 38 Gegenproben
+[  280s] Seite geschrieben: docs/index.html (838 KB)
