@@ -2532,7 +2532,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.08568983751931436,
+  "last_gain": -0.05922312542587593,
   "max_gain": 0.03421549564766746,
   "min_gain": -0.1535674923462288,
   "sp_gain": -0.0034791406535115144
@@ -2604,8 +2604,8 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.0678482230299422,
-  "max_gain": 0.0678482230299422,
+  "last_gain": 0.07422900385802333,
+  "max_gain": 0.07422900385802333,
   "min_gain": -0.09351295395978276,
   "sp_gain": -0.0030832351439327166
  },
@@ -2622,7 +2622,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.12754383217134668,
+  "last_gain": -0.10616149288573073,
   "max_gain": -0.004313974456732095,
   "min_gain": -0.20950948994959795,
   "sp_gain": -0.003718621861675153
@@ -2640,7 +2640,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.10690464326475413,
+  "last_gain": -0.09681924297783995,
   "max_gain": 0.05983962606774029,
   "min_gain": -0.14921130174710173,
   "sp_gain": -0.003718621861675153
@@ -2658,7 +2658,7 @@
   "hit": true,
   "hit_date": "2026-12-17",
   "days_to_hit": 9,
-  "last_gain": 0.17130905957104026,
+  "last_gain": 0.1918898283286674,
   "max_gain": 0.2944790695535999,
   "min_gain": 0.022172420504676715,
   "sp_gain": 0.01115106736644278
@@ -2712,7 +2712,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.12257141113281245,
+  "last_gain": 0.11542855398995533,
   "max_gain": 0.1665142822265624,
   "min_gain": -0.05514282226562495,
   "sp_gain": 0.021585190459392223
@@ -2730,7 +2730,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.003172600888877719,
+  "last_gain": 0.009517742154304232,
   "max_gain": 0.017449214120334178,
   "min_gain": -0.07931471966029835,
   "sp_gain": 0.021585190459392223
@@ -2748,8 +2748,8 @@
   "hit": true,
   "hit_date": "2026-12-18",
   "days_to_hit": 9,
-  "last_gain": 0.2388426158442678,
-  "max_gain": 0.24428520343818283,
+  "last_gain": 0.2626089000238556,
+  "max_gain": 0.2626089000238556,
   "min_gain": -0.045446250035555136,
   "sp_gain": 0.021585190459392223
  },
@@ -2802,7 +2802,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.07697708905764755,
+  "last_gain": -0.08656997233585939,
   "max_gain": -0.017547963746989415,
   "min_gain": -0.11616752357521198,
   "sp_gain": 0.016722960470983983
@@ -2820,8 +2820,8 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.08931207749691228,
-  "max_gain": 0.09965528689423198,
+  "last_gain": 0.12329663996629092,
+  "max_gain": 0.12329663996629092,
   "min_gain": 0.009850574218094987,
   "sp_gain": 0.04709669037080677
  },
@@ -2838,7 +2838,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.1017129140145916,
+  "last_gain": 0.09948300419376244,
   "max_gain": 0.10505023645383171,
   "min_gain": -0.0689821403819969,
   "sp_gain": 0.04709669037080677
@@ -2874,7 +2874,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.01291553156632097,
+  "last_gain": 0.010888390965764883,
   "max_gain": 0.01679597958401291,
   "min_gain": -0.03822544864780408,
   "sp_gain": 0.0441922601612712
@@ -2910,7 +2910,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.059030230471524,
+  "last_gain": 0.05832754069434998,
   "max_gain": 0.12192555630109991,
   "min_gain": 0.005270608949553557,
   "sp_gain": 0.05638991304785512
@@ -2928,7 +2928,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.0050000000000000044,
+  "last_gain": 0.03037498474121092,
   "max_gain": 0.042874984741210875,
   "min_gain": -0.02949996948242184,
   "sp_gain": 0.05638991304785512
@@ -2964,7 +2964,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.004072950898963423,
+  "last_gain": 0.016380365097662164,
   "max_gain": 0.08234456544472057,
   "min_gain": -0.047458832074422475,
   "sp_gain": 0.07035363710196907
@@ -2982,7 +2982,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.05088142044848731,
+  "last_gain": -0.03443719583032545,
   "max_gain": 0.09606885826612399,
   "min_gain": -0.05088142044848731,
   "sp_gain": 0.0579803871982445
@@ -3000,7 +3000,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.028780342985726293,
+  "last_gain": 0.031364257934809237,
   "max_gain": 0.0841419077835468,
   "min_gain": 0.028780342985726293,
   "sp_gain": 0.0579803871982445
@@ -3054,7 +3054,7 @@
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.02473682604338001,
+  "last_gain": 0.03621055201480261,
   "max_gain": 0.05263157894736836,
   "min_gain": 0.02473682604338001,
   "sp_gain": 0.025267465370101716
@@ -3094,5 +3094,23 @@
   "max_gain": -0.024686262071325293,
   "min_gain": -0.06957668803900152,
   "sp_gain": 0.01056107071672785
+ },
+ {
+  "ticker": "APTV",
+  "name": "Aptiv",
+  "signal_date": "2026-12-23",
+  "score": 80.0,
+  "price_at_signal": 37.31,
+  "entry_date": null,
+  "entry_open": null,
+  "status": "wartet",
+  "days": 0,
+  "hit": false,
+  "hit_date": null,
+  "days_to_hit": null,
+  "last_gain": null,
+  "max_gain": null,
+  "min_gain": null,
+  "sp_gain": null
  }
 ]
