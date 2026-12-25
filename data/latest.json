@@ -1,7 +1,7 @@
 {
  "run_utc_date": "2026-12-25",
- "run_utc": "2026-12-25T05:06:07Z",
- "stale_count": 84,
+ "run_utc": "2026-12-25T09:18:31Z",
+ "stale_count": 83,
  "asof": "2026-12-24",
  "top": [
   "COIN",
@@ -49,8 +49,8 @@
  ],
  "counts": {
   "universe": 602,
-  "data": 601,
-  "liquid": 567,
+  "data": 602,
+  "liquid": 568,
   "dd": 153,
   "pass": 57
  },
@@ -59,7 +59,6 @@
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
   "MDAX: 44 Aktien von Wikipedia gelesen",
-  "84 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis.",
-  "Ohne Kursdaten bei Yahoo (1): APH"
+  "83 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
  ]
 }
