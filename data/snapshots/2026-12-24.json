@@ -18,8 +18,8 @@
   "ALAB"
  ],
  "watch": [
-  "HOOD",
   "MU",
+  "HOOD",
   "LRCX",
   "AMAT",
   "TER",
@@ -41,8 +41,8 @@
   "RDDT",
   "DELL",
   "FIS",
-  "DDOG",
-  "CRM"
+  "CIEN",
+  "DDOG"
  ],
  "score": {
   "COIN": 91.5,
@@ -60,8 +60,8 @@
   "LITE": 79.8,
   "APTV": 79.5,
   "ALAB": 79.5,
-  "HOOD": 77.8,
-  "MU": 77.5,
+  "MU": 77.7,
+  "HOOD": 77.6,
   "LRCX": 76.2,
   "AMAT": 75.5,
   "TER": 73.0,
@@ -83,7 +83,7 @@
   "RDDT": 65.7,
   "DELL": 65.5,
   "FIS": 65.5,
-  "DDOG": 65.0,
-  "CRM": 65.0
+  "CIEN": 65.1,
+  "DDOG": 65.0
  }
 }

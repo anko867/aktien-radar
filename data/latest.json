@@ -1,6 +1,6 @@
 {
  "run_utc_date": "2026-12-26",
- "run_utc": "2026-12-26T05:05:34Z",
+ "run_utc": "2026-12-26T08:54:14Z",
  "stale_count": 83,
  "asof": "2026-12-24",
  "top": [
@@ -21,8 +21,8 @@
   "ALAB"
  ],
  "watch": [
-  "HOOD",
   "MU",
+  "HOOD",
   "LRCX",
   "AMAT",
   "TER",
@@ -44,8 +44,8 @@
   "RDDT",
   "DELL",
   "FIS",
-  "DDOG",
-  "CRM"
+  "CIEN",
+  "DDOG"
  ],
  "counts": {
   "universe": 602,
