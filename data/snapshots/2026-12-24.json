@@ -22,7 +22,6 @@
   "MU",
   "LRCX",
   "AMAT",
-  "GLW",
   "TER",
   "ARM",
   "RHM.DE",
@@ -42,12 +41,13 @@
   "RDDT",
   "DELL",
   "FIS",
+  "DDOG",
   "CRM"
  ],
  "score": {
   "COIN": 91.5,
   "ORCL": 88.7,
-  "NOW": 87.5,
+  "NOW": 87.4,
   "IFX.DE": 85.1,
   "NVDA": 84.7,
   "VRT": 83.6,
@@ -64,7 +64,6 @@
   "MU": 77.5,
   "LRCX": 76.2,
   "AMAT": 75.5,
-  "GLW": 73.9,
   "TER": 73.0,
   "ARM": 72.4,
   "RHM.DE": 72.2,
@@ -84,6 +83,7 @@
   "RDDT": 65.7,
   "DELL": 65.5,
   "FIS": 65.5,
-  "CRM": 65.2
+  "DDOG": 65.0,
+  "CRM": 65.0
  }
 }

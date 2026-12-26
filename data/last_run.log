@@ -1,21 +1,20 @@
 [    0s] Python 3.12.16, pandas 3.1.2, numpy 2.5.5, yfinance 1.9.0
-[    0s] Aktienliste: 602 Aktien
-[   66s] Kurse: 602 Aktien, Datenstand 2026-12-24
-[   66s] Handelbar: 568, Kandidaten fuer Analystendaten: 258
-[   81s] Top: 15 (alle Filter), Beobachtung: 25
+[    1s] Aktienliste: 602 Aktien
+[   38s] Kurse: 602 Aktien, Datenstand 2026-12-24
+[   39s] Handelbar: 568, Kandidaten fuer Analystendaten: 258
+[   44s] Top: 15 (alle Filter), Beobachtung: 25
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: IFX.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: RHM.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: AIXA.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: KGX.DE"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SHA0.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: EIN.DE"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: BVB.DE"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ANT"}}}
-[   84s] Analystenverlauf geladen
-[   87s] Nachrichten geladen (39 mit Treffern)
-[  175s] SEC-Insiderdaten: 38 von 38
-[  176s] FRED: OK: 3 von 3 Reihen
-[  269s] Finnhub: OK: 38 von 38 Aktien
-[  269s] Alpha Vantage: OK: 14 von 14 Aktien (0 neu abgerufen, Rest aus dem Zwischenspeicher dieses Tages)
-[  276s] Financial Modeling Prep: OK: 38 Gegenproben
-[  276s] Seite geschrieben: docs/index.html (838 KB)
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SHA0.DE"}}}
+[   45s] Analystenverlauf geladen
+[   48s] Nachrichten geladen (39 mit Treffern)
+[  135s] SEC-Insiderdaten: 38 von 38
+[  136s] FRED: OK: 3 von 3 Reihen
+[  230s] Finnhub: OK: 38 von 38 Aktien
+[  230s] Alpha Vantage: OK: 14 von 14 Aktien (0 neu abgerufen, Rest aus dem Zwischenspeicher dieses Tages)
+[  240s] Financial Modeling Prep: OK: 38 Gegenproben
+[  240s] Seite geschrieben: docs/index.html (837 KB)
