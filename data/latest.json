@@ -1,22 +1,64 @@
 {
- "run_utc_date": "2026-12-26",
- "run_utc": "2026-12-26T16:42:31Z",
- "stale_count": 83,
- "asof": "2026-12-24",
- "top": [],
- "watch": [],
+ "run_utc_date": "2026-12-29",
+ "run_utc": "2026-12-29T05:46:59Z",
+ "stale_count": 1,
+ "asof": "2026-12-28",
+ "top": [
+  "FSLR",
+  "NVDA",
+  "VRT",
+  "ORCL",
+  "WDC",
+  "HOOD",
+  "STX",
+  "LITE",
+  "IFX.DE",
+  "ALAB",
+  "ALB",
+  "NRG",
+  "FCX",
+  "ARM",
+  "AIXA.DE"
+ ],
+ "watch": [
+  "NOW",
+  "COIN",
+  "LRCX",
+  "AMAT",
+  "SMCI",
+  "TER",
+  "RKLB",
+  "TWLO",
+  "NBIS",
+  "RHM.DE",
+  "MU",
+  "TKA.DE",
+  "DELL",
+  "INTC",
+  "APTV",
+  "FLEX",
+  "FIX",
+  "RDDT",
+  "MRVL",
+  "KLAC",
+  "DDOG",
+  "ON",
+  "KGX.DE",
+  "CIEN",
+  "INTU"
+ ],
  "counts": {
   "universe": 602,
   "data": 602,
   "liquid": 568,
   "dd": 153,
-  "pass": 0
+  "pass": 42
  },
  "notes": [
   "S&P 500: 503 Aktien von Wikipedia gelesen",
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
   "MDAX: 44 Aktien von Wikipedia gelesen",
-  "83 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
+  "1 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
  ]
 }
