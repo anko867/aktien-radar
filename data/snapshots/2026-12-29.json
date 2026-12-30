@@ -31,6 +31,7 @@
   "ON",
   "MRVL",
   "SMCI",
+  "TKA.DE",
   "KLAC",
   "FIX",
   "NRG",
@@ -39,10 +40,9 @@
   "CIEN",
   "INTU",
   "TWLO",
+  "KGX.DE",
   "MELI",
-  "RDDT",
-  "BKR",
-  "TKA.DE"
+  "RDDT"
  ],
  "score": {
   "NOW": 87.4,
@@ -50,7 +50,7 @@
   "WDC": 82.6,
   "STX": 80.6,
   "LITE": 80.0,
-  "IFX.DE": 79.2,
+  "IFX.DE": 79.1,
   "HOOD": 77.3,
   "FSLR": 76.6,
   "ARM": 74.1,
@@ -58,7 +58,7 @@
   "ALB": 71.6,
   "CRM": 71.2,
   "AIXA.DE": 70.7,
-  "RHM.DE": 70.3,
+  "RHM.DE": 69.6,
   "DELL": 68.6,
   "LRCX": 76.2,
   "VRT": 75.6,
@@ -73,6 +73,7 @@
   "ON": 67.9,
   "MRVL": 67.9,
   "SMCI": 67.8,
+  "TKA.DE": 67.6,
   "KLAC": 67.5,
   "FIX": 67.5,
   "NRG": 67.0,
@@ -81,9 +82,8 @@
   "CIEN": 65.7,
   "INTU": 65.6,
   "TWLO": 65.6,
+  "KGX.DE": 65.1,
   "MELI": 64.1,
-  "RDDT": 63.3,
-  "BKR": 63.0,
-  "TKA.DE": 63.0
+  "RDDT": 63.3
  }
 }
