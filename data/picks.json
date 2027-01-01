@@ -2599,15 +2599,15 @@
   "price_at_signal": 75.42,
   "entry_date": "2026-12-03",
   "entry_open": 70.525,
-  "status": "läuft",
-  "days": 19,
+  "status": "abgeschlossen",
+  "days": 20,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.003473984279066311,
+  "last_gain": -0.00801137793948048,
   "max_gain": 0.08670680937916253,
   "min_gain": -0.09351295395978276,
-  "sp_gain": -0.009433505434173095
+  "sp_gain": -0.018327947760160113
  },
  {
   "ticker": "NBIS",
@@ -2618,14 +2618,14 @@
   "entry_date": "2026-12-04",
   "entry_open": 106.63,
   "status": "läuft",
-  "days": 18,
+  "days": 19,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.17284067129228986,
+  "last_gain": -0.19403540602969027,
   "max_gain": -0.004313974456732095,
   "min_gain": -0.20950948994959795,
-  "sp_gain": -0.010064844795567796
+  "sp_gain": -0.018953618232521285
  },
  {
   "ticker": "SNDK",
@@ -2636,14 +2636,14 @@
   "entry_date": "2026-12-04",
   "entry_open": 96.675,
   "status": "läuft",
-  "days": 18,
+  "days": 19,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.11507628289438898,
+  "last_gain": -0.133488554448582,
   "max_gain": 0.05983962606774029,
   "min_gain": -0.14921130174710173,
-  "sp_gain": -0.010064844795567796
+  "sp_gain": -0.018953618232521285
  },
  {
   "ticker": "LITE",
@@ -2654,14 +2654,14 @@
   "entry_date": "2026-12-07",
   "entry_open": 540.31,
   "status": "läuft",
-  "days": 17,
+  "days": 18,
   "hit": true,
   "hit_date": "2026-12-17",
   "days_to_hit": 9,
-  "last_gain": 0.14824818335376277,
+  "last_gain": 0.12054192070682435,
   "max_gain": 0.2944790695535999,
   "min_gain": 0.022172420504676715,
-  "sp_gain": 0.004710125847148472
+  "sp_gain": -0.004311314225483365
  },
  {
   "ticker": "MU",
@@ -2672,14 +2672,14 @@
   "entry_date": "2026-12-07",
   "entry_open": 681.9954,
   "status": "läuft",
-  "days": 17,
+  "days": 18,
   "hit": true,
   "hit_date": "2026-12-17",
   "days_to_hit": 9,
-  "last_gain": 0.023789816540020103,
+  "last_gain": -0.0028818307295714884,
   "max_gain": 0.26047822282158273,
   "min_gain": -0.024892580253342955,
-  "sp_gain": 0.004710125847148472
+  "sp_gain": -0.004311314225483365
  },
  {
   "ticker": "GLW",
@@ -2690,14 +2690,14 @@
   "entry_date": "2026-12-07",
   "entry_open": 107.02,
   "status": "läuft",
-  "days": 17,
+  "days": 18,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.024107590007360624,
+  "last_gain": -0.04279568627660657,
   "max_gain": 0.046439930635384874,
   "min_gain": -0.07344415275186111,
-  "sp_gain": 0.004710125847148472
+  "sp_gain": -0.004311314225483365
  },
  {
   "ticker": "DDOG",
@@ -2708,14 +2708,14 @@
   "entry_date": "2026-12-08",
   "entry_open": 175.0,
   "status": "läuft",
-  "days": 16,
+  "days": 17,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.15680001395089294,
+  "last_gain": 0.14702854701450896,
   "max_gain": 0.1665142822265624,
   "min_gain": -0.05514282226562495,
-  "sp_gain": 0.015077784512757875
+  "sp_gain": 0.005963251707267858
  },
  {
   "ticker": "KGX.DE",
@@ -2726,14 +2726,14 @@
   "entry_date": "2026-12-08",
   "entry_open": 31.52,
   "status": "läuft",
-  "days": 16,
+  "days": 17,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
   "last_gain": 0.027284282927087844,
   "max_gain": 0.027284282927087844,
   "min_gain": -0.07931471966029835,
-  "sp_gain": 0.015077784512757875
+  "sp_gain": 0.005963251707267858
  },
  {
   "ticker": "P",
@@ -2744,14 +2744,14 @@
   "entry_date": "2026-12-08",
   "entry_open": 110.24,
   "status": "läuft",
-  "days": 16,
+  "days": 17,
   "hit": true,
   "hit_date": "2026-12-18",
   "days_to_hit": 9,
-  "last_gain": 0.26242743891311027,
+  "last_gain": 0.23385347340580842,
   "max_gain": 0.27621557663005114,
   "min_gain": -0.045446250035555136,
-  "sp_gain": 0.015077784512757875
+  "sp_gain": 0.005963251707267858
  },
  {
   "ticker": "MCHP",
@@ -2762,14 +2762,14 @@
   "entry_date": "2026-12-08",
   "entry_open": 61.56,
   "status": "läuft",
-  "days": 16,
+  "days": 17,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.07050032579224208,
+  "last_gain": 0.05653020572780876,
   "max_gain": 0.10526314811045157,
   "min_gain": -0.07959716401183947,
-  "sp_gain": 0.015077784512757875
+  "sp_gain": 0.005963251707267858
  },
  {
   "ticker": "NRG",
@@ -2780,14 +2780,14 @@
   "entry_date": "2026-12-08",
   "entry_open": 98.16,
   "status": "läuft",
-  "days": 16,
+  "days": 17,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.0874082506271554,
+  "last_gain": 0.0683577713339345,
   "max_gain": 0.11501622723034655,
   "min_gain": -0.014160625175073438,
-  "sp_gain": 0.015077784512757875
+  "sp_gain": 0.005963251707267858
  },
  {
   "ticker": "NOW",
@@ -2798,14 +2798,14 @@
   "entry_date": "2026-12-09",
   "entry_open": 85.48,
   "status": "läuft",
-  "days": 15,
+  "days": 16,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.05217602408418043,
+  "last_gain": -0.04503984502011993,
   "max_gain": -0.017547963746989415,
   "min_gain": -0.11616752357521198,
-  "sp_gain": 0.010246526492851071
+  "sp_gain": 0.0011753742640874254
  },
  {
   "ticker": "ENR.DE",
@@ -2816,14 +2816,14 @@
   "entry_date": "2026-12-11",
   "entry_open": 121.82,
   "status": "läuft",
-  "days": 13,
+  "days": 14,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
   "last_gain": 0.14890828324155447,
   "max_gain": 0.15202755450222893,
   "min_gain": 0.009850574218094987,
-  "sp_gain": 0.04042677846012599
+  "sp_gain": 0.03108463330763711
  },
  {
   "ticker": "VST",
@@ -2834,14 +2834,14 @@
   "entry_date": "2026-12-11",
   "entry_open": 134.536,
   "status": "läuft",
-  "days": 13,
+  "days": 14,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.05904769929153142,
+  "last_gain": 0.030802439536185444,
   "max_gain": 0.10557808347616726,
   "min_gain": -0.0689821403819969,
-  "sp_gain": 0.04042677846012599
+  "sp_gain": 0.03108463330763711
  },
  {
   "ticker": "AVGO",
@@ -2852,14 +2852,14 @@
   "entry_date": "2026-12-14",
   "entry_open": 352.37,
   "status": "läuft",
-  "days": 12,
+  "days": 13,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.11726309069236796,
+  "last_gain": 0.09785168730034632,
   "max_gain": 0.14686263800263144,
   "min_gain": -0.013880216557070502,
-  "sp_gain": 0.037540849210269345
+  "sp_gain": 0.02822461724120684
  },
  {
   "ticker": "DASH",
@@ -2870,14 +2870,14 @@
   "entry_date": "2026-12-14",
   "entry_open": 172.66,
   "status": "läuft",
-  "days": 12,
+  "days": 13,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.0016796509832666118,
+  "last_gain": 0.0035908438783587293,
   "max_gain": 0.02710525064588709,
   "min_gain": -0.03822544864780408,
-  "sp_gain": 0.037540849210269345
+  "sp_gain": 0.02822461724120684
  },
  {
   "ticker": "WYNN",
@@ -2888,14 +2888,14 @@
   "entry_date": "2026-12-14",
   "entry_open": 84.77,
   "status": "läuft",
-  "days": 12,
+  "days": 13,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.0589831331603452,
+  "last_gain": -0.07290315618623144,
   "max_gain": -0.015217569154384547,
-  "min_gain": -0.06936413219616322,
-  "sp_gain": 0.037540849210269345
+  "min_gain": -0.07290315618623144,
+  "sp_gain": 0.02822461724120684
  },
  {
   "ticker": "AIXA.DE",
@@ -2906,14 +2906,14 @@
   "entry_date": "2026-12-15",
   "entry_open": 28.46,
   "status": "läuft",
-  "days": 11,
+  "days": 12,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
   "last_gain": 0.08468031736781056,
   "max_gain": 0.12192555630109991,
   "min_gain": 0.005270608949553557,
-  "sp_gain": 0.04966080414305507
+  "sp_gain": 0.04023574531508434
  },
  {
   "ticker": "RHM.DE",
@@ -2924,14 +2924,14 @@
   "entry_date": "2026-12-15",
   "entry_open": 800.0,
   "status": "läuft",
-  "days": 11,
+  "days": 12,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
   "last_gain": 0.0787500000000001,
   "max_gain": 0.0787500000000001,
   "min_gain": -0.02949996948242184,
-  "sp_gain": 0.04966080414305507
+  "sp_gain": 0.04023574531508434
  },
  {
   "ticker": "ORCL",
@@ -2942,14 +2942,14 @@
   "entry_date": "2026-12-16",
   "entry_open": 112.59,
   "status": "läuft",
-  "days": 10,
+  "days": 11,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.007371896776368958,
+  "last_gain": -0.013766724156483945,
   "max_gain": 0.07451822801258423,
-  "min_gain": -0.001509886974639718,
-  "sp_gain": 0.06353558052858932
+  "min_gain": -0.013766724156483945,
+  "sp_gain": 0.05398593804164764
  },
  {
   "ticker": "RKLB",
@@ -2960,14 +2960,14 @@
   "entry_date": "2026-12-16",
   "entry_open": 56.47,
   "status": "läuft",
-  "days": 10,
+  "days": 11,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.05330267524639143,
+  "last_gain": -0.08004250681876279,
   "max_gain": 0.08234456544472057,
-  "min_gain": -0.05330267524639143,
-  "sp_gain": 0.06353558052858932
+  "min_gain": -0.08004250681876279,
+  "sp_gain": 0.05398593804164764
  },
  {
   "ticker": "ALAB",
@@ -2978,14 +2978,14 @@
   "entry_date": "2026-12-17",
   "entry_open": 219.53,
   "status": "läuft",
-  "days": 9,
+  "days": 10,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.1116020595646745,
+  "last_gain": -0.12066690493537346,
   "max_gain": 0.09606885826612399,
-  "min_gain": -0.1116020595646745,
-  "sp_gain": 0.05124114711589711
+  "min_gain": -0.12066690493537346,
+  "sp_gain": 0.04180189815581081
  },
  {
   "ticker": "ARM",
@@ -2996,14 +2996,14 @@
   "entry_date": "2026-12-17",
   "entry_open": 181.895,
   "status": "läuft",
-  "days": 9,
+  "days": 10,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.03570746982279771,
+  "last_gain": -0.056818529762292735,
   "max_gain": 0.0841419077835468,
-  "min_gain": -0.03570746982279771,
-  "sp_gain": 0.05124114711589711
+  "min_gain": -0.056818529762292735,
+  "sp_gain": 0.04180189815581081
  },
  {
   "ticker": "AMAT",
@@ -3014,14 +3014,14 @@
   "entry_date": "2026-12-18",
   "entry_open": 320.47,
   "status": "läuft",
-  "days": 8,
+  "days": 9,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.09155301970896357,
+  "last_gain": -0.10681190394090712,
   "max_gain": 0.02430807412628,
-  "min_gain": -0.09155301970896357,
-  "sp_gain": 0.018736603662875995
+  "min_gain": -0.10681190394090712,
+  "sp_gain": 0.009589217781807102
  },
  {
   "ticker": "ALB",
@@ -3032,14 +3032,14 @@
   "entry_date": "2026-12-18",
   "entry_open": 80.7,
   "status": "läuft",
-  "days": 8,
+  "days": 9,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.014126387023032816,
+  "last_gain": 0.005204533013913437,
   "max_gain": 0.043866184007389286,
   "min_gain": -0.014126387023032816,
-  "sp_gain": 0.018736603662875995
+  "sp_gain": 0.009589217781807102
  },
  {
   "ticker": "IFX.DE",
@@ -3050,14 +3050,14 @@
   "entry_date": "2026-12-18",
   "entry_open": 47.5,
   "status": "läuft",
-  "days": 8,
+  "days": 9,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
   "last_gain": 0.04073687101665291,
   "max_gain": 0.05263157894736836,
   "min_gain": 0.02473682604338001,
-  "sp_gain": 0.018736603662875995
+  "sp_gain": 0.009589217781807102
  },
  {
   "ticker": "STX",
@@ -3068,14 +3068,14 @@
   "entry_date": "2026-12-21",
   "entry_open": 611.7396,
   "status": "läuft",
-  "days": 7,
+  "days": 8,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.008434321513601573,
+  "last_gain": -0.019304999386763888,
   "max_gain": -0.0013877468539289506,
   "min_gain": -0.03849615480599611,
-  "sp_gain": 0.004123887423123085
+  "sp_gain": -0.004892288728428951
  },
  {
   "ticker": "NVDA",
@@ -3086,14 +3086,14 @@
   "entry_date": "2026-12-21",
   "entry_open": 145.02,
   "status": "läuft",
-  "days": 7,
+  "days": 8,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.05757830545796827,
+  "last_gain": -0.07012824347900382,
   "max_gain": -0.021859040653381734,
-  "min_gain": -0.06957668803900152,
-  "sp_gain": 0.004123887423123085
+  "min_gain": -0.07012824347900382,
+  "sp_gain": -0.004892288728428951
  },
  {
   "ticker": "APTV",
@@ -3104,14 +3104,14 @@
   "entry_date": "2026-12-24",
   "entry_open": 37.52,
   "status": "läuft",
-  "days": 4,
+  "days": 5,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.0229211247297203,
+  "last_gain": -0.026119390465880077,
   "max_gain": 0.005596990456038231,
-  "min_gain": -0.0229211247297203,
-  "sp_gain": -0.006369910221298403
+  "min_gain": -0.026119390465880077,
+  "sp_gain": -0.015291861019539055
  },
  {
   "ticker": "COIN",
@@ -3122,14 +3122,14 @@
   "entry_date": "2026-12-28",
   "entry_open": 97.27,
   "status": "läuft",
-  "days": 3,
+  "days": 4,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.040814163959278615,
+  "last_gain": -0.028888636327449202,
   "max_gain": 0.008327389903801441,
   "min_gain": -0.040814163959278615,
-  "sp_gain": -0.01338866494793034
+  "sp_gain": -0.02224759331460402
  },
  {
   "ticker": "FCX",
@@ -3140,14 +3140,14 @@
   "entry_date": "2026-12-29",
   "entry_open": 51.35,
   "status": "läuft",
-  "days": 2,
+  "days": 3,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.02570593445079572,
-  "max_gain": -0.011294995785632311,
+  "last_gain": 0.09639729133456765,
+  "max_gain": 0.09639729133456765,
   "min_gain": -0.02570593445079572,
-  "sp_gain": -0.011798170218067616
+  "sp_gain": -0.020671379870977113
  },
  {
   "ticker": "FSLR",
@@ -3158,14 +3158,14 @@
   "entry_date": "2026-12-29",
   "entry_open": 149.41,
   "status": "läuft",
-  "days": 2,
+  "days": 3,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.019208957269468363,
+  "last_gain": -0.015795465849051893,
   "max_gain": 0.0012716848721585627,
   "min_gain": -0.019208957269468363,
-  "sp_gain": -0.011798170218067616
+  "sp_gain": -0.020671379870977113
  },
  {
   "ticker": "CRM",
@@ -3176,14 +3176,14 @@
   "entry_date": "2026-12-30",
   "entry_open": 156.38,
   "status": "läuft",
-  "days": 1,
+  "days": 2,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": -0.021933801173242617,
+  "last_gain": -0.024619554823525736,
   "max_gain": -0.021933801173242617,
-  "min_gain": -0.021933801173242617,
-  "sp_gain": -0.008380442253347886
+  "min_gain": -0.024619554823525736,
+  "sp_gain": -0.01728434018860392
  },
  {
   "ticker": "DELL",
@@ -3194,14 +3194,14 @@
   "entry_date": "2026-12-30",
   "entry_open": 358.69,
   "status": "läuft",
-  "days": 1,
+  "days": 2,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.0018678605637070245,
+  "last_gain": -0.003038825533111078,
   "max_gain": 0.0018678605637070245,
-  "min_gain": 0.0018678605637070245,
-  "sp_gain": -0.008380442253347886
+  "min_gain": -0.003038825533111078,
+  "sp_gain": -0.01728434018860392
  },
  {
   "ticker": "WDC",
@@ -3212,14 +3212,14 @@
   "entry_date": "2026-12-30",
   "entry_open": 351.9,
   "status": "läuft",
-  "days": 1,
+  "days": 2,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": 0.0026144172881259475,
+  "last_gain": -0.0166240585535119,
   "max_gain": 0.0026144172881259475,
-  "min_gain": 0.0026144172881259475,
-  "sp_gain": -0.008380442253347886
+  "min_gain": -0.0166240585535119,
+  "sp_gain": -0.01728434018860392
  },
  {
   "ticker": "ASML",
@@ -3227,17 +3227,17 @@
   "signal_date": "2026-12-30",
   "score": 65.9,
   "price_at_signal": 1367.67,
-  "entry_date": null,
-  "entry_open": null,
-  "status": "wartet",
-  "days": 0,
+  "entry_date": "2026-12-31",
+  "entry_open": 1366.39,
+  "status": "läuft",
+  "days": 1,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": null,
-  "max_gain": null,
-  "min_gain": null,
-  "sp_gain": null
+  "last_gain": -0.008855433262991652,
+  "max_gain": -0.008855433262991652,
+  "min_gain": -0.008855433262991652,
+  "sp_gain": -0.008979147159510537
  },
  {
   "ticker": "GEV",
@@ -3245,17 +3245,17 @@
   "signal_date": "2026-12-30",
   "score": 64.8,
   "price_at_signal": 807.05,
-  "entry_date": null,
-  "entry_open": null,
-  "status": "wartet",
-  "days": 0,
+  "entry_date": "2026-12-31",
+  "entry_open": 802.16,
+  "status": "läuft",
+  "days": 1,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": null,
-  "max_gain": null,
-  "min_gain": null,
-  "sp_gain": null
+  "last_gain": -0.0068315306824249244,
+  "max_gain": -0.0068315306824249244,
+  "min_gain": -0.0068315306824249244,
+  "sp_gain": -0.008979147159510537
  },
  {
   "ticker": "AMD",
@@ -3263,17 +3263,17 @@
   "signal_date": "2026-12-30",
   "score": 62.0,
   "price_at_signal": 473.05,
-  "entry_date": null,
-  "entry_open": null,
-  "status": "wartet",
-  "days": 0,
+  "entry_date": "2026-12-31",
+  "entry_open": 469.51,
+  "status": "läuft",
+  "days": 1,
   "hit": false,
   "hit_date": null,
   "days_to_hit": null,
-  "last_gain": null,
-  "max_gain": null,
-  "min_gain": null,
-  "sp_gain": null
+  "last_gain": -0.006687854535848858,
+  "max_gain": -0.006687854535848858,
+  "min_gain": -0.006687854535848858,
+  "sp_gain": -0.008979147159510537
  },
  {
   "ticker": "HPE",
@@ -3281,6 +3281,24 @@
   "signal_date": "2026-12-30",
   "score": 61.1,
   "price_at_signal": 49.44,
+  "entry_date": "2026-12-31",
+  "entry_open": 49.48,
+  "status": "läuft",
+  "days": 1,
+  "hit": false,
+  "hit_date": null,
+  "days_to_hit": null,
+  "last_gain": -0.01596606553831914,
+  "max_gain": -0.01596606553831914,
+  "min_gain": -0.01596606553831914,
+  "sp_gain": -0.008979147159510537
+ },
+ {
+  "ticker": "ECHO",
+  "name": "EchoStar",
+  "signal_date": "2026-12-31",
+  "score": 59.7,
+  "price_at_signal": 98.9,
   "entry_date": null,
   "entry_open": null,
   "status": "wartet",
