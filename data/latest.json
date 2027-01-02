@@ -1,6 +1,6 @@
 {
  "run_utc_date": "2027-01-02",
- "run_utc": "2027-01-02T10:55:18Z",
+ "run_utc": "2027-01-02T11:50:40Z",
  "stale_count": 83,
  "asof": "2026-12-31",
  "top": [
@@ -60,6 +60,6 @@
   "DAX: 40 Aktien von Wikipedia gelesen",
   "MDAX: 44 Aktien von Wikipedia gelesen",
   "83 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis.",
-  "Ohne Kursdaten bei Yahoo (1): AXP"
+  "Ohne Kursdaten bei Yahoo (1): AJG"
  ]
 }
