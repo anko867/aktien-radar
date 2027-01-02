@@ -1,6 +1,6 @@
 {
- "run_utc_date": "2027-01-01",
- "run_utc": "2027-01-01T10:01:42Z",
+ "run_utc_date": "2027-01-02",
+ "run_utc": "2027-01-02T05:04:50Z",
  "stale_count": 83,
  "asof": "2026-12-31",
  "top": [
@@ -30,8 +30,8 @@
   "ALAB",
   "RKLB",
   "COIN",
-  "MSTR",
   "HOOD",
+  "MSTR",
   "KLAC",
   "ARM",
   "FSLR",
@@ -49,8 +49,8 @@
  ],
  "counts": {
   "universe": 602,
-  "data": 602,
-  "liquid": 568,
+  "data": 601,
+  "liquid": 567,
   "dd": 159,
   "pass": 28
  },
@@ -59,6 +59,7 @@
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
   "MDAX: 44 Aktien von Wikipedia gelesen",
-  "83 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
+  "83 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis.",
+  "Ohne Kursdaten bei Yahoo (1): ABNB"
  ]
 }
