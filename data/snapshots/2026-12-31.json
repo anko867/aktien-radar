@@ -7,6 +7,7 @@
   "WDC",
   "STX",
   "NVDA",
+  "KGX.DE",
   "DDOG",
   "NRG",
   "AMD",
@@ -14,7 +15,6 @@
   "ENR.DE",
   "ASML",
   "GEV",
-  "ECHO",
   "MCHP"
  ],
  "watch": [
@@ -24,7 +24,6 @@
   "MU",
   "FLEX",
   "LITE",
-  "ALAB",
   "RKLB",
   "COIN",
   "HOOD",
@@ -42,7 +41,8 @@
   "BE",
   "CDNS",
   "MELI",
-  "KGX.DE"
+  "CAT",
+  "VST"
  ],
  "score": {
   "NOW": 95.0,
@@ -51,6 +51,7 @@
   "WDC": 82.6,
   "STX": 81.0,
   "NVDA": 74.3,
+  "KGX.DE": 70.0,
   "DDOG": 69.2,
   "NRG": 69.2,
   "AMD": 63.4,
@@ -58,7 +59,6 @@
   "ENR.DE": 60.7,
   "ASML": 60.3,
   "GEV": 60.1,
-  "ECHO": 59.7,
   "MCHP": 59.7,
   "LRCX": 76.2,
   "VRT": 75.6,
@@ -66,7 +66,6 @@
   "MU": 73.2,
   "FLEX": 73.1,
   "LITE": 73.1,
-  "ALAB": 72.5,
   "RKLB": 72.3,
   "COIN": 71.5,
   "HOOD": 70.5,
@@ -84,6 +83,7 @@
   "BE": 60.4,
   "CDNS": 59.1,
   "MELI": 59.1,
-  "KGX.DE": 58.9
+  "CAT": 58.7,
+  "VST": 58.2
  }
 }

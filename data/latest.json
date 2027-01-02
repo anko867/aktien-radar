@@ -1,6 +1,6 @@
 {
  "run_utc_date": "2027-01-02",
- "run_utc": "2027-01-02T05:04:50Z",
+ "run_utc": "2027-01-02T09:27:37Z",
  "stale_count": 83,
  "asof": "2026-12-31",
  "top": [
@@ -10,6 +10,7 @@
   "WDC",
   "STX",
   "NVDA",
+  "KGX.DE",
   "DDOG",
   "NRG",
   "AMD",
@@ -17,7 +18,6 @@
   "ENR.DE",
   "ASML",
   "GEV",
-  "ECHO",
   "MCHP"
  ],
  "watch": [
@@ -27,7 +27,6 @@
   "MU",
   "FLEX",
   "LITE",
-  "ALAB",
   "RKLB",
   "COIN",
   "HOOD",
@@ -45,12 +44,13 @@
   "BE",
   "CDNS",
   "MELI",
-  "KGX.DE"
+  "CAT",
+  "VST"
  ],
  "counts": {
   "universe": 602,
-  "data": 601,
-  "liquid": 567,
+  "data": 602,
+  "liquid": 568,
   "dd": 159,
   "pass": 28
  },
@@ -59,7 +59,6 @@
   "Nasdaq-100: 101 Aktien von Wikipedia gelesen",
   "DAX: 40 Aktien von Wikipedia gelesen",
   "MDAX: 44 Aktien von Wikipedia gelesen",
-  "83 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis.",
-  "Ohne Kursdaten bei Yahoo (1): ABNB"
+  "83 Aktien haben für den Datenstand-Tag bei Yahoo noch keinen Kurs; ihre Karten zeigen den letzten echten Kurs mit Hinweis."
  ]
 }
