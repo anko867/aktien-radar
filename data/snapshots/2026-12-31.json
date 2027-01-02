@@ -4,7 +4,6 @@
   "NOW",
   "IFX.DE",
   "ORCL",
-  "WDC",
   "STX",
   "NVDA",
   "KGX.DE",
@@ -15,7 +14,8 @@
   "ENR.DE",
   "ASML",
   "GEV",
-  "MCHP"
+  "MCHP",
+  "MELI"
  ],
  "watch": [
   "LRCX",
@@ -29,10 +29,10 @@
   "HOOD",
   "MSTR",
   "KLAC",
-  "ARM",
   "FSLR",
   "SMCI",
   "CIEN",
+  "WDC",
   "AIXA.DE",
   "RDDT",
   "ALB",
@@ -40,15 +40,14 @@
   "CRM",
   "BE",
   "CDNS",
-  "MELI",
   "CAT",
-  "VST"
+  "VST",
+  "RHM.DE"
  ],
  "score": {
   "NOW": 95.0,
   "IFX.DE": 84.5,
   "ORCL": 82.6,
-  "WDC": 82.6,
   "STX": 81.0,
   "NVDA": 74.3,
   "KGX.DE": 70.0,
@@ -60,6 +59,7 @@
   "ASML": 60.3,
   "GEV": 60.1,
   "MCHP": 59.7,
+  "MELI": 59.1,
   "LRCX": 76.2,
   "VRT": 75.6,
   "AMAT": 75.5,
@@ -71,10 +71,10 @@
   "HOOD": 70.5,
   "MSTR": 70.3,
   "KLAC": 69.9,
-  "ARM": 69.0,
   "FSLR": 68.6,
   "SMCI": 68.5,
   "CIEN": 68.1,
+  "WDC": 68.0,
   "AIXA.DE": 66.0,
   "RDDT": 64.6,
   "ALB": 64.0,
@@ -82,8 +82,8 @@
   "CRM": 61.6,
   "BE": 60.4,
   "CDNS": 59.1,
-  "MELI": 59.1,
   "CAT": 58.7,
-  "VST": 58.2
+  "VST": 58.2,
+  "RHM.DE": 57.7
  }
 }
